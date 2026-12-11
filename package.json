@@ -1,0 +1,27 @@
+{
+  "name": "ridgeline-quote-approvals",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "process:samples": "node src/process-samples.js",
+    "test": "node --test",
+    "start": "node src/server.js",
+    "dev:client": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.2",
+    "decimal.js": "^10.6.0",
+    "express": "5.2.1",
+    "mongodb": "7.5.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "vite": "7.3.7"
+  }
+}

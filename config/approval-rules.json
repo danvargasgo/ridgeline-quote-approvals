@@ -1,0 +1,9 @@
+{
+  "regionalManagerDiscountPctAbove": 15,
+  "regionalManagerNetUsdAtLeast": 25000,
+  "vpDiscountPctAbove": 25,
+  "extractionConfidenceBelow": 0.85,
+  "stockMaxAgeHours": 24,
+  "reportingMaxAgeHours": 36,
+  "duplicateWindowHours": 24
+}
