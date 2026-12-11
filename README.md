@@ -2,7 +2,7 @@
 
 ## Repository
 
-[Public GitHub repository](<PUBLIC_GITHUB_URL>)
+[Public GitHub repository](https://github.com/danvargasgo/ridgeline-quote-approvals)
 
 ## How to Run
 
